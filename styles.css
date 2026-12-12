@@ -392,3 +392,20 @@ a.course-entry:hover, .current-course { background: var(--data); color: var(--ac
 .solutions li+li,.specification-links li+li{margin-top:10px}
 @media(max-width:400px){.lesson .figure{margin-inline:-7px}}
 @media print{.figure{break-inside:avoid}svg{print-color-adjust:exact}}
+.plate-open{display:block;width:100%;cursor:zoom-in;background:white;color:var(--ink);font:inherit;border:0;padding:0;text-align:left}
+.plate-open:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.plate-title{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;border-bottom:1px solid #e0e6ef;font-size:14px;font-weight:700}
+.plate-title small{color:#5441b4;font-size:12px}
+.art{display:block}
+#fig1 .art{background:#132441}
+.plate svg{font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;max-width:500px}
+#zoom{border:0;border-radius:12px;padding:0;width:min(96vw,980px);max-width:96vw;max-height:94dvh;overscroll-behavior:contain}
+#zoom::backdrop{background:#101835ce}
+#zoomBody{overflow:auto;max-height:calc(94dvh - 48px)}
+#zoomBody svg{display:block;width:100%;min-width:610px;font-family:"Segoe UI","Microsoft YaHei",sans-serif}
+#exitZoom{display:block;cursor:pointer;padding:10px 20px;font:inherit;background:white;color:#44368e;margin-left:auto;border:0}
+body:has(#zoom[open]){overflow:hidden}
+@media print{.plate-title small{display:none}}
+#zoom .hint{display:none}
+@media(max-width:660px){#zoom .hint{display:block;position:absolute;top:13px;left:16px;color:#485971;font-size:13px}}
+#exitZoom{height:48px}
