@@ -409,3 +409,7 @@ body:has(#zoom[open]){overflow:hidden}
 #zoom .hint{display:none}
 @media(max-width:660px){#zoom .hint{display:block;position:absolute;top:13px;left:16px;color:#485971;font-size:13px}}
 #exitZoom{height:48px}
+.turnpage{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.turnpage a{flex:1 1 220px;padding:12px 15px;line-height:1.6;font-size:15px;font-weight:650;text-decoration:none;background:#eeecfc;border:1px solid #dcd7fa;border-radius:10px}
+.turnpage small{display:block;color:#55577a;font-size:12px;font-weight:500;margin-bottom:3px}
+.turnpage a:hover{background:#e1dcfc}
