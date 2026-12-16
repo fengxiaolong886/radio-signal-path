@@ -1,0 +1,46 @@
+#readProgress{position:fixed;inset:0 0 auto;height:3px;z-index:8;transform-origin:left;transform:scaleX(0);background:#6052c7;pointer-events:none}
+.menus{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.menus>details{flex:1 1 auto;background:white;border:1px solid #d8d9ee;border-radius:10px;margin:0;min-width:0}
+.menus>details[open]{flex-basis:100%}
+.menus summary,.deep summary{font-size:15px;line-height:1.55;font-weight:650;color:var(--accent-dark);cursor:pointer;padding:12px}
+.menus summary span,.menus summary small{font-size:12px;color:var(--muted);font-weight:500;margin-left:5px}
+#topics{scroll-margin-top:10px}
+#topics nav{padding:0 12px 10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+#topics a,.backTopics,#resume{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;text-decoration:none;line-height:1.5}
+#topics a{padding:6px 0;border-top:1px solid var(--line);color:var(--ink)}
+#topics a:hover,.backTopics:hover,#resume:hover{text-decoration:underline}
+#topics em{font:600 12px system-ui;color:var(--accent)}
+.backTopics{width:fit-content;margin:8px 0 -15px auto;font-size:14px}
+#resume{font-weight:650;color:#016e60}
+.guide,.lesson .reading-section .look{font-size:16px;line-height:1.8;color:#334966}
+.guide b{font-size:14px;color:#007365;margin-right:10px}
+.lesson .reading-section .look{border-left:3px solid #46a797;padding-left:12px;margin-top:16px}
+.lesson .reading-section h2{align-items:flex-start;line-height:1.45}
+.reading-section h2>b{font-weight:730}
+.reading-section h2 small{display:block;color:#5145a3;font-size:16px;letter-spacing:.02em;font-weight:600;margin-top:4px}
+.reading-section h2>span{align-self:flex-start;margin-top:5px}
+.deep{border:1px solid #d9d9ef;background:#f6f6ff;border-radius:10px;margin-top:13px}
+.deep summary{font-size:16px;min-height:46px;padding:12px 14px}
+.deep[open]{background:white}
+.deep[open] summary{background:#f2f1ff;border-radius:10px 10px 0 0}
+.deep p{padding:10px 15px 2px;font-size:16px;line-height:1.82}
+.deep p:last-child{padding-bottom:12px}
+.compare{margin-top:14px;border-block:1px solid #cdd9e7}
+.compare>div{display:grid;grid-template-columns:1fr 2.8fr;align-items:baseline;gap:10px;padding:12px 5px;font-size:16px;line-height:1.75}
+.compare>div+div{border-top:1px solid #dce4ec}
+.compare dt{font-weight:650;color:#006e60;overflow-wrap:anywhere}
+.plate-title{gap:8px}
+.plate-title small{flex:none;white-space:nowrap}
+.lesson figcaption{font-size:14px;line-height:1.75}
+.reading-section a,.reading-section p,.review li{overflow-wrap:anywhere}
+@media(max-width:480px){
+ .menus summary{padding:11px 9px;font-size:14px}
+ .menus summary span,.menus summary small{font-size:11px;margin-left:2px}
+ .lesson .figure{margin-inline:-10px}
+ .lesson .plate-title{padding:10px 11px}
+ #topics nav{grid-template-columns:1fr}
+ .lesson .reading-section h2{font-size:21px}
+ .compare>div{grid-template-columns:minmax(66px,1fr) 2.5fr}
+}
+@media(max-width:355px){.menus summary small,.course-menu:not([open]) summary span{display:none}}
+@media print{#readProgress,.menus,.backTopics,#resume{display:none}}
